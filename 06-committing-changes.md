@@ -5,3 +5,5 @@ for committing the changes that were staged in the previous lab , firstly i crea
 ![alt text](<Screenshot 2026-12-24 205646.png>)
  ![alt text](<Screenshot 2026-12-24 205622.png>)
  ![alt text](<Screenshot 2026-12-24 205634.png>)
+ ![alt text](<Screenshot 2026-12-24 210900.png>)
+  ![alt text](<Screenshot 2026-12-24 210849.png>)
