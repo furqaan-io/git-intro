@@ -1,0 +1,1 @@
+this is an first commit to test the example.txt file for the lab 10-resetting-commits.md and
